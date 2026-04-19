@@ -1,4 +1,4 @@
-# LaneFlow AMR: Technical System Documentation
+# LaneFlow AMR
 ## Advanced Lane-Aware Multi-Robot Traffic Control
 
 ---
